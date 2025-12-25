@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database (contains user data)
+resume_analyzer.db
+
+# Uploaded Resumes (contains user files)
+Uploaded_Resumes/
+
+# System files
+.DS_Store
+Thumbs.db
